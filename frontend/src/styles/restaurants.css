@@ -1,0 +1,52 @@
+.search-box{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:35px;
+}
+
+.search-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.search-buttons{
+    margin-top:20px;
+    display:flex;
+    gap:15px;
+}
+
+.restaurant-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.restaurant-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.restaurant-card:hover{
+    transform:translateY(-8px);
+}
+
+.restaurant-title{
+    font-size:28px;
+    color:#ff5a5f;
+    margin-bottom:15px;
+}
+
+.badge{
+    display:inline-block;
+    background:#fff3cd;
+    padding:5px 12px;
+    border-radius:20px;
+    margin-top:10px;
+    font-size:14px;
+}
